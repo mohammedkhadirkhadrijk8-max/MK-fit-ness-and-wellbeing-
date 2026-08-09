@@ -1,0 +1,6 @@
+{
+  "name": "MK Fitness & Routine Tracker",
+  "description": "Personalized Apple Fitness style routine and workout tracker for Mohammed Khadir Khadri JK",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
